@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prof-1",
+      "description": "Professional 1 profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzY3NjI4NTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "prof-2",
+      "description": "Professional 2 profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1656338997878-279d71d48f6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2NzU2NzI4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "prof-3",
+      "description": "Professional 3 profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njc2MzU5OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "prof-4",
+      "description": "Professional 4 profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1758691462615-beafbf50bf3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjYXJlZ2l2ZXIlMjBwcm9mZXNzaW9uYWx8ZW58MHx8fHwxNzY3NjQ3NTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "caregiver professional"
+    },
+    {
+      "id": "prof-5",
+      "description": "Professional 5 profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1765896387377-e293914d1e69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxudXJzZSUyMHNtaWxpbmd8ZW58MHx8fHwxNzY3NjQ3NTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nurse smiling"
+    },
+    {
+      "id": "company-1",
+      "description": "Company 1 logo",
+      "imageUrl": "https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21wYW55JTIwbG9nb3xlbnwwfHx8fDE3Njc2NDQ4Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "company-2",
+      "description": "Company 2 logo",
+      "imageUrl": "https://images.unsplash.com/photo-1722235623200-59966a71af50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxoZWFsdGhjYXJlJTIwbG9nb3xlbnwwfHx8fDE3Njc2NDc1ODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthcare logo"
+    },
+    {
+      "id": "company-3",
+      "description": "Company 3 logo",
+      "imageUrl": "https://images.unsplash.com/photo-1747862712521-e4a37b12a039?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzY3NjE2NzIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract logo"
+    },
+    {
+      "id": "job-detail-hero",
+      "description": "Job detail hero image",
+      "imageUrl": "https://images.unsplash.com/photo-1758206523750-a3e2c61d3633?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjYXJlZ2l2ZXIlMjBwYXRpZW50fGVufDB8fHx8MTc2NzY0NzU4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "caregiver patient"
+    }
+  ]
 }

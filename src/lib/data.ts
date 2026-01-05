@@ -1,0 +1,131 @@
+import type { Job, Professional, Company } from './types';
+import { PlaceHolderImages } from './placeholder-images';
+
+const findImage = (id: string) => PlaceHolderImages.find(img => img.id === id)?.imageUrl || '';
+
+export const companies: Company[] = [
+    { id: 'comp-1', name: 'Senior Care Plus', logoUrl: findImage('company-1'), verified: true },
+    { id: 'comp-2', name: 'At-Home Comfort', logoUrl: findImage('company-2'), verified: false },
+    { id: 'comp-3', name: 'Guardian Angels Home Care', logoUrl: findImage('company-3'), verified: true },
+];
+
+export const professionals: Professional[] = [
+    {
+        id: 'prof-1',
+        name: 'Ana Silva',
+        photoUrl: findImage('prof-1'),
+        documentStatus: 'verified',
+        ratingsAvg: 4.9,
+        ratingsCount: 89,
+        corem: 'COREN-SP 123456',
+        skills: ['Curativos', 'Sondas', 'Suporte Alzheimer', 'Medicação'],
+        yearsExperience: 8,
+        availability: ['Diurno', 'Noturno'],
+        hourlyRate: 50,
+        serviceRadiusKm: 15,
+        homeBaseGeoPoint: { latitude: -23.5505, longitude: -46.6333 },
+    },
+    {
+        id: 'prof-2',
+        name: 'Bruno Costa',
+        photoUrl: findImage('prof-2'),
+        documentStatus: 'verified',
+        ratingsAvg: 4.8,
+        ratingsCount: 65,
+        skills: ['Fisioterapia Respiratória', 'Mobilidade Reduzida', 'Curativos'],
+        yearsExperience: 5,
+        availability: ['Finais de Semana', 'Noturno'],
+        hourlyRate: 55,
+        serviceRadiusKm: 20,
+        homeBaseGeoPoint: { latitude: -23.5613, longitude: -46.6565 },
+    },
+    {
+        id: 'prof-3',
+        name: 'Carla Dias',
+        photoUrl: findImage('prof-3'),
+        documentStatus: 'pending',
+        ratingsAvg: 4.7,
+        ratingsCount: 42,
+        corem: 'CRTE-RJ 654321',
+        skills: ['Acompanhamento Geriátrico', 'Pós-operatório', 'Sondas'],
+        yearsExperience: 10,
+        availability: ['Diurno'],
+        hourlyRate: 60,
+        serviceRadiusKm: 10,
+        homeBaseGeoPoint: { latitude: -22.9068, longitude: -43.1729 },
+    },
+     {
+        id: 'prof-4',
+        name: 'Daniel Martins',
+        photoUrl: findImage('prof-4'),
+        documentStatus: 'verified',
+        ratingsAvg: 5.0,
+        ratingsCount: 112,
+        corem: 'COREN-MG 112233',
+        skills: ['Cuidados Paliativos', 'Suporte Demência', 'Medicação', 'Sondas'],
+        yearsExperience: 12,
+        availability: ['Diurno', 'Noturno', 'Finais de Semana'],
+        hourlyRate: 65,
+        serviceRadiusKm: 25,
+        homeBaseGeoPoint: { latitude: -19.9167, longitude: -43.9345 },
+    },
+    {
+        id: 'prof-5',
+        name: 'Elisa Ferreira',
+        photoUrl: findImage('prof-5'),
+        documentStatus: 'verified',
+        ratingsAvg: 4.9,
+        ratingsCount: 78,
+        skills: ['Pediatria', 'Acompanhamento Escolar', 'Primeiros Socorros'],
+        yearsExperience: 6,
+        availability: ['Diurno', 'Finais de Semana'],
+        hourlyRate: 45,
+        serviceRadiusKm: 12,
+        homeBaseGeoPoint: { latitude: -23.57, longitude: -46.64 },
+    }
+];
+
+export const jobs: Job[] = [
+    {
+        id: 'job-1',
+        company: companies[0],
+        title: 'Técnico de Enfermagem para Idoso com Alzheimer',
+        description: 'Buscamos técnico(a) de enfermagem com experiência em cuidados com pacientes com Alzheimer. O profissional será responsável por administrar medicamentos, auxiliar na higiene, realizar curativos simples e acompanhar o paciente em atividades diárias.',
+        requirements: ['Experiência com Alzheimer', 'Curso de Técnico de Enfermagem completo', 'Paciência e empatia'],
+        specialty: ['Geriatria', 'Alzheimer'],
+        schedule: ['Diurno', 'Seg-Sex'],
+        pay: { type: 'hourly', amount: 45 },
+        location: { address: 'Vila Mariana, São Paulo - SP', geoPoint: { latitude: -23.5880, longitude: -46.6322 } },
+        status: 'open',
+        createdAt: new Date('2024-07-20T10:00:00Z'),
+    },
+    {
+        id: 'job-2',
+        company: companies[1],
+        title: 'Cuidador(a) de Idosos para Plantão Noturno',
+        description: 'Vaga para cuidador(a) de idosos para plantões noturnos. O paciente possui mobilidade reduzida e necessita de auxílio para se locomover e para as necessidades básicas durante a noite. Ambiente tranquilo.',
+        requirements: ['Experiência como cuidador(a)', 'Disponibilidade noturna', 'Força para auxílio na locomoção'],
+        specialty: ['Acompanhamento Noturno', 'Mobilidade Reduzida'],
+        schedule: ['Noturno', 'Escala 12x36'],
+        pay: { type: 'shift', amount: 200 },
+        location: { address: 'Copacabana, Rio de Janeiro - RJ', geoPoint: { latitude: -22.9697, longitude: -43.1868 } },
+        status: 'open',
+        createdAt: new Date('2024-07-19T14:30:00Z'),
+    },
+    {
+        id: 'job-3',
+        company: companies[2],
+        title: 'Enfermeiro(a) para Cuidados Pós-operatórios',
+        description: 'Necessitamos de enfermeiro(a) padrão para acompanhamento de paciente em recuperação de cirurgia cardíaca. É essencial ter experiência com curativos complexos, administração de medicação intravenosa e monitoramento de sinais vitais.',
+        requirements: ['Graduação em Enfermagem', 'Experiência em pós-operatório', 'COREN ativo'],
+        specialty: ['Pós-operatório', 'Cardiologia'],
+        schedule: ['Diurno', 'Finais de Semana'],
+        pay: { type: 'hourly', amount: 70 },
+        location: { address: 'Savassi, Belo Horizonte - MG', geoPoint: { latitude: -19.9366, longitude: -43.9325 } },
+        status: 'open',
+        createdAt: new Date('2024-07-21T09:00:00Z'),
+    },
+];
+
+export const allSkills = [...new Set(professionals.flatMap(p => p.skills).concat(jobs.flatMap(j => j.specialty)))];
+export const allAvailability = ['Diurno', 'Noturno', 'Finais de Semana', 'Seg-Sex', 'Escala 12x36'];
